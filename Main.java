@@ -4,7 +4,11 @@ public class Main {
 
     
     public static void main (String[] args){
-        int age = 1;
+ test2
+        int age2 = 2;
+
+        int age1 = 1;
+ main
 
     }
 }
